@@ -80,15 +80,64 @@
     try {
       await cena.systems["mindar-image-system"].start();
       document.documentElement.classList.add("ar-ativo");
+      arrumarCamadas();
       $("inicio").hidden = true;
       $("hud").hidden = false;
       $("dica").hidden = false;
       atualizarHud();
+      if (new URLSearchParams(location.search).has("debug")) iniciarDebug();
     } catch (e) {
       erro.textContent = "Não foi possível abrir a câmara. Confirma as permissões do browser.";
       erro.hidden = false;
       console.error(e);
     }
+  }
+
+  // Camadas explícitas: vídeo da câmara (0) < cena 3D transparente (1) < interface (10+)
+  function arrumarCamadas() {
+    const video = document.querySelector("video");
+    if (video) {
+      video.setAttribute("playsinline", "");
+      video.muted = true;
+      video.style.zIndex = "0";
+      video.style.display = "block";
+      video.play().catch(() => {});
+    }
+    const canvas = cena.canvas;
+    if (canvas) {
+      canvas.style.zIndex = "1";
+      canvas.style.background = "transparent";
+    }
+    if (cena.renderer) cena.renderer.setClearColor(0x000000, 0);
+  }
+
+  // Diagnóstico no ecrã (abrir com ?debug no fim do endereço)
+  function iniciarDebug() {
+    const caixa = document.createElement("pre");
+    caixa.id = "debug";
+    document.body.appendChild(caixa);
+    const atualizar = () => {
+      const v = document.querySelector("video");
+      const cs = v && getComputedStyle(v);
+      const r = v && v.getBoundingClientRect();
+      const gl = cena.renderer && cena.renderer.getContext();
+      const meio = document.elementFromPoint(innerWidth / 2, innerHeight / 2);
+      caixa.textContent = [
+        `videos: ${document.querySelectorAll("video").length}`,
+        v ? `video: ${v.videoWidth}x${v.videoHeight} ready=${v.readyState} paused=${v.paused}` : "video: NENHUM",
+        v ? `css: display=${cs.display} vis=${cs.visibility} op=${cs.opacity} z=${cs.zIndex} pos=${cs.position}` : "",
+        v ? `rect: ${Math.round(r.left)},${Math.round(r.top)} ${Math.round(r.width)}x${Math.round(r.height)}` : "",
+        v ? `pai: ${v.parentElement && v.parentElement.tagName}` : "",
+        `canvas alpha: ${gl ? gl.getContextAttributes().alpha : "?"}`,
+        `no centro: ${meio ? meio.tagName + (meio.id ? "#" + meio.id : "") + "." + meio.className : "?"}`,
+        `fundo html: ${getComputedStyle(document.documentElement).backgroundColor}`,
+        `fundo body: ${getComputedStyle(document.body).backgroundColor}`,
+        `ecrã: ${innerWidth}x${innerHeight}`,
+        navigator.userAgent.replace(/.*\) /, "").slice(0, 60),
+      ].join("\n");
+    };
+    atualizar();
+    setInterval(atualizar, 1000);
   }
 
   $("btn-comecar").addEventListener("click", comecar);

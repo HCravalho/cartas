@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <title>Cartas — Escape Room AR</title>
-  <link rel="stylesheet" href="estilo.css?v=3">
+  <link rel="stylesheet" href="estilo.css?v=4">
   <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
-  <script src="cartas.js?v=3"></script>
+  <script src="cartas.js?v=4"></script>
 </head>
 <body>
   <!-- Ecrã inicial: o toque do utilizador é necessário para abrir a câmara (sobretudo no iPhone) -->
@@ -41,12 +41,12 @@
 
   <a-scene id="cena"
     mindar-image="imageTargetSrc: ./targets.mind; autoStart: false; uiScanning: no; uiLoading: no; maxTrack: 1"
-    color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights"
+    color-space="sRGB" renderer="alpha: true; antialias: true; colorManagement: true"
     vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
     <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
     <!-- As entidades de cada carta são criadas por app.js a partir de cartas.js -->
   </a-scene>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

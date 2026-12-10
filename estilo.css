@@ -13,6 +13,19 @@ html, body {
 html { background: #111; }
 body { background: transparent; }
 
+#debug {
+  position: fixed;
+  top: 3.5rem; left: 0.5rem; right: 0.5rem;
+  z-index: 30;
+  margin: 0;
+  padding: 0.5rem;
+  font: 11px/1.35 monospace;
+  white-space: pre-wrap;
+  background: #000b;
+  color: #7f7;
+  pointer-events: none;
+}
+
 /* Durante o jogo não há fundo nenhum: só a câmara */
 html.ar-ativo, html.ar-ativo body { background: transparent !important; }
 
