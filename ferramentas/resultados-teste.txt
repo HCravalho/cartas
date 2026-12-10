@@ -1,0 +1,70 @@
+OK   0 Carta de Teste         8°   0.9s
+OK   0 Carta de Teste       188°   0.9s
+NADA  1 Ás de Copas            8°    -    viu: 
+NADA  1 Ás de Copas          188°    -    viu: 
+OK   2 Rei de Copas           8°   0.9s
+OK   2 Rei de Copas         188°   0.9s
+OK   3 Dama de Copas          8°   0.9s
+OK   3 Dama de Copas        188°   0.9s
+ERRO  4 Valete de Copas        8°   0.9s  viu: Dama de Copas
+ERRO  4 Valete de Copas      188°   0.9s  viu: Dama de Copas
+OK   5 10 de Copas            8°   0.9s
+OK   5 10 de Copas          188°   0.9s
+NADA  6 6 de Copas             8°    -    viu: 
+NADA  6 6 de Copas           188°    -    viu: 
+NADA  7 4 de Copas             8°    -    viu: 
+NADA  7 4 de Copas           188°    -    viu: 
+OK   8 Ás de Ouros            8°   0.9s
+OK   8 Ás de Ouros          188°   0.9s
+ERRO  9 Rei de Ouros           8°   0.9s  viu: Dama de Copas, Rei de Ouros
+ERRO  9 Rei de Ouros         188°   0.9s  viu: Dama de Copas, Rei de Ouros
+ERRO 10 Dama de Ouros          8°   0.9s  viu: Dama de Copas
+ERRO 10 Dama de Ouros        188°   0.9s  viu: Dama de Copas
+OK  11 Valete de Ouros        8°   0.9s
+OK  11 Valete de Ouros      188°   0.9s
+OK  12 10 de Ouros            8°   0.9s
+OK  12 10 de Ouros          188°   1.0s
+NADA 13 6 de Ouros             8°    -    viu: 
+NADA 13 6 de Ouros           188°    -    viu: 
+NADA 14 4 de Ouros             8°    -    viu: 
+NADA 14 4 de Ouros           188°    -    viu: 
+OK  15 Ás de Paus             8°   0.9s
+NADA 15 Ás de Paus           188°    -    viu: 
+ERRO 16 Rei de Paus            8°   0.9s  viu: Rei de Copas
+ERRO 16 Rei de Paus          188°   0.9s  viu: Rei de Copas
+ERRO 17 Dama de Paus           8°   0.9s  viu: Valete de Copas
+ERRO 17 Dama de Paus         188°   0.9s  viu: Valete de Copas
+OK  18 Valete de Paus         8°   0.9s
+OK  18 Valete de Paus       188°   0.9s
+OK  19 10 de Paus             8°   0.9s
+OK  19 10 de Paus           188°   0.9s
+ERRO 20 6 de Paus              8°   0.9s  viu: Ás de Paus
+ERRO 20 6 de Paus            188°   0.9s  viu: Ás de Paus
+ERRO 21 4 de Paus              8°   0.9s  viu: Ás de Paus
+ERRO 21 4 de Paus            188°   0.9s  viu: Ás de Paus
+OK  22 Ás de Espadas          8°   0.9s
+OK  22 Ás de Espadas        188°   1.3s
+ERRO 23 Rei de Espadas         8°   0.9s  viu: Rei de Ouros, Rei de Copas
+ERRO 23 Rei de Espadas       188°   0.9s  viu: Rei de Ouros, Rei de Copas, Rei de Paus
+ERRO 24 Dama de Espadas        8°   0.9s  viu: Dama de Copas, Dama de Espadas
+ERRO 24 Dama de Espadas      188°   0.9s  viu: Dama de Copas, Dama de Espadas
+ERRO 25 Valete de Espadas      8°   0.9s  viu: Dama de Copas
+ERRO 25 Valete de Espadas    188°   0.9s  viu: Dama de Copas
+OK  26 10 de Espadas          8°   0.9s
+OK  26 10 de Espadas        188°   0.9s
+NADA 27 6 de Espadas           8°    -    viu: 
+NADA 27 6 de Espadas         188°    -    viu: 
+NADA 28 4 de Espadas           8°    -    viu: 
+NADA 28 4 de Espadas         188°    -    viu: 
+OK  29 Joker a cores          8°   0.9s
+OK  29 Joker a cores        188°   0.9s
+OK  30 Joker preto            8°   0.9s
+ERRO 30 Joker preto          188°   0.9s  viu: Joker a cores
+OK  31 Chave                  8°   0.9s
+OK  31 Chave                188°   0.9s
+OK  32 Lua                    8°   0.9s
+OK  32 Lua                  188°   0.9s
+OK  33 Ampulheta              8°   0.9s
+OK  33 Ampulheta            188°   0.9s
+OK  34 Bússola                8°   0.9s
+OK  34 Bússola              188°   0.9s

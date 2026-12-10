@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartas — Galeria de teste</title>
+  <script src="cartas.js?v=5"></script>
+  <style>
+    html, body { margin: 0; height: 100%; background: #2b2b2b; color: #eee; font-family: system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; }
+    img { max-height: 80vh; max-width: 90vw; box-shadow: 0 8px 30px #000a; border-radius: 12px; }
+    nav { display: flex; align-items: center; gap: 1rem; }
+    button { font-size: 1.4rem; padding: 0.4rem 1.2rem; border-radius: 8px; border: none; cursor: pointer; }
+    #legenda { min-width: 16rem; text-align: center; }
+    small { opacity: 0.6; }
+  </style>
+</head>
+<body>
+  <img id="carta" alt="">
+  <nav>
+    <button id="ant">◀</button>
+    <span id="legenda"></span>
+    <button id="seg">▶</button>
+  </nav>
+  <small>Setas do teclado ou toque para mudar de carta. Aponta o telemóvel (com o jogo aberto) para este ecrã.</small>
+  <script>
+    const cartas = window.JOGO.cartas;
+    let i = Number(location.hash.slice(1)) || 0;
+    const mostrar = () => {
+      i = (i + cartas.length) % cartas.length;
+      document.getElementById("carta").src = cartas[i].imagem;
+      document.getElementById("legenda").textContent = `${i + 1} / ${cartas.length} — ${cartas[i].nome}`;
+      history.replaceState(null, "", "#" + i);
+    };
+    document.getElementById("ant").onclick = () => { i--; mostrar(); };
+    document.getElementById("seg").onclick = () => { i++; mostrar(); };
+    document.getElementById("carta").onclick = () => { i++; mostrar(); };
+    addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === " ") { i++; mostrar(); }
+      if (e.key === "ArrowLeft") { i--; mostrar(); }
+    });
+    mostrar();
+  </script>
+</body>
+</html>

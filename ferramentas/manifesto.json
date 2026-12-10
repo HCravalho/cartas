@@ -1,0 +1,177 @@
+[
+ {
+  "ficheiro": "carta-teste.png",
+  "nome": "Carta de Teste",
+  "cor": "#e63946"
+ },
+ {
+  "ficheiro": "A-copas.png",
+  "nome": "Ás de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "K-copas.png",
+  "nome": "Rei de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "Q-copas.png",
+  "nome": "Dama de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "J-copas.png",
+  "nome": "Valete de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "10-copas.png",
+  "nome": "10 de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "6-copas.png",
+  "nome": "6 de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "4-copas.png",
+  "nome": "4 de Copas",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "A-ouros.png",
+  "nome": "Ás de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "K-ouros.png",
+  "nome": "Rei de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "Q-ouros.png",
+  "nome": "Dama de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "J-ouros.png",
+  "nome": "Valete de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "10-ouros.png",
+  "nome": "10 de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "6-ouros.png",
+  "nome": "6 de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "4-ouros.png",
+  "nome": "4 de Ouros",
+  "cor": "#c8102e"
+ },
+ {
+  "ficheiro": "A-paus.png",
+  "nome": "Ás de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "K-paus.png",
+  "nome": "Rei de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "Q-paus.png",
+  "nome": "Dama de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "J-paus.png",
+  "nome": "Valete de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "10-paus.png",
+  "nome": "10 de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "6-paus.png",
+  "nome": "6 de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "4-paus.png",
+  "nome": "4 de Paus",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "A-espadas.png",
+  "nome": "Ás de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "K-espadas.png",
+  "nome": "Rei de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "Q-espadas.png",
+  "nome": "Dama de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "J-espadas.png",
+  "nome": "Valete de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "10-espadas.png",
+  "nome": "10 de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "6-espadas.png",
+  "nome": "6 de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "4-espadas.png",
+  "nome": "4 de Espadas",
+  "cor": "#457b9d"
+ },
+ {
+  "ficheiro": "joker-cor.png",
+  "nome": "Joker a cores",
+  "cor": "#6a4c93"
+ },
+ {
+  "ficheiro": "joker-preto.png",
+  "nome": "Joker preto",
+  "cor": "#6a4c93"
+ },
+ {
+  "ficheiro": "tema-chave.png",
+  "nome": "Chave",
+  "cor": "#2a9d8f"
+ },
+ {
+  "ficheiro": "tema-lua.png",
+  "nome": "Lua",
+  "cor": "#2a9d8f"
+ },
+ {
+  "ficheiro": "tema-ampulheta.png",
+  "nome": "Ampulheta",
+  "cor": "#2a9d8f"
+ },
+ {
+  "ficheiro": "tema-bussola.png",
+  "nome": "Bússola",
+  "cor": "#2a9d8f"
+ }
+]
