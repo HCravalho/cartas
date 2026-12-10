@@ -1,7 +1,7 @@
 # Cartas — Escape Room em Realidade Aumentada
 
 Site para telemóvel: o jogador aponta a câmara para cartas de jogar e recebe pistas.
-Publicado em https://hmcarvalho.github.io/cartas/
+Publicado em https://hcravalho.github.io/cartas/
 
 Tecnologia: [MindAR](https://github.com/hiukim/mind-ar-js) (reconhecimento de imagem) + A-Frame. Sem servidor, só ficheiros estáticos.
 
