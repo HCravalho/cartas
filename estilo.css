@@ -13,6 +13,9 @@ html, body {
 html { background: #111; }
 body { background: transparent; }
 
+/* Durante o jogo não há fundo nenhum: só a câmara */
+html.ar-ativo, html.ar-ativo body { background: transparent !important; }
+
 /* Vídeo da câmara e cena 3D a ocupar o ecrã todo */
 a-scene, a-scene canvas { background: transparent !important; }
 

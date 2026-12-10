@@ -79,6 +79,7 @@
 
     try {
       await cena.systems["mindar-image-system"].start();
+      document.documentElement.classList.add("ar-ativo");
       $("inicio").hidden = true;
       $("hud").hidden = false;
       $("dica").hidden = false;
