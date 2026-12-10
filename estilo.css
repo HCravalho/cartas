@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+.ecra {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+  background: radial-gradient(circle at 50% 30%, #2a1a3a, #0d0d12 70%);
+}
+
+.ecra h1 { font-size: 2.5rem; margin: 0; letter-spacing: 0.05em; }
+.ecra p { max-width: 22rem; line-height: 1.5; opacity: 0.9; }
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.9rem 2.2rem;
+  border: none;
+  border-radius: 999px;
+  background: #e63946;
+  color: #fff;
+  cursor: pointer;
+}
+
+.erro { color: #ffb4b4; }
+
+#hud {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  background: linear-gradient(#000a, transparent);
+}
+
+#hud button {
+  padding: 0.3rem 0.8rem;
+  background: #fff3;
+  font-size: 1.2rem;
+}
+
+#dica {
+  position: fixed;
+  bottom: 2rem; left: 0; right: 0;
+  z-index: 10;
+  margin: 0;
+  text-align: center;
+  text-shadow: 0 1px 4px #000;
+  animation: pulsar 2s ease-in-out infinite;
+}
+
+@keyframes pulsar { 50% { opacity: 0.4; } }
+
+#pista {
+  position: fixed;
+  left: 1rem; right: 1rem;
+  bottom: max(1.5rem, env(safe-area-inset-bottom));
+  z-index: 10;
+  padding: 1rem 1.25rem;
+  border-left: 6px solid #e63946;
+  border-radius: 12px;
+  background: #000c;
+  backdrop-filter: blur(6px);
+}
+
+#pista h2 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+#pista p { margin: 0; line-height: 1.4; }
+
+[hidden] { display: none !important; }
+
+/* MindAR coloca o vídeo da câmara por trás da cena */
+.a-enter-vr, .a-enter-ar { display: none !important; }

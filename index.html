@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Cartas — Escape Room AR</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+  <script src="cartas.js"></script>
+</head>
+<body>
+  <!-- Ecrã inicial: o toque do utilizador é necessário para abrir a câmara (sobretudo no iPhone) -->
+  <section id="inicio" class="ecra">
+    <h1>Cartas</h1>
+    <p>Encontra as cartas escondidas e aponta a câmara para elas.</p>
+    <button id="btn-comecar">Começar</button>
+    <p id="erro" class="erro" hidden></p>
+  </section>
+
+  <!-- Barra de progresso durante o jogo -->
+  <header id="hud" hidden>
+    <span id="progresso"></span>
+    <button id="btn-reiniciar" title="Reiniciar progresso">↺</button>
+  </header>
+
+  <p id="dica" hidden>Aponta a câmara para uma carta…</p>
+
+  <!-- Pista mostrada quando uma carta é reconhecida -->
+  <aside id="pista" hidden>
+    <h2 id="pista-titulo"></h2>
+    <p id="pista-texto"></p>
+  </aside>
+
+  <!-- Ecrã final -->
+  <section id="fim" class="ecra" hidden>
+    <h1>Conseguiste!</h1>
+    <p id="fim-texto"></p>
+    <button id="btn-fim-reiniciar">Jogar outra vez</button>
+  </section>
+
+  <a-scene id="cena"
+    mindar-image="imageTargetSrc: ./targets.mind; autoStart: false; uiScanning: no; uiLoading: no; maxTrack: 1"
+    color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights"
+    vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+    <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+    <!-- As entidades de cada carta são criadas por app.js a partir de cartas.js -->
+  </a-scene>
+
+  <script src="app.js"></script>
+</body>
+</html>
